@@ -26,7 +26,7 @@ private fun findFrequentId(ids: IntArray): List<Int> {
 
     val list = ArrayList<Int>()
     //print(minHeap.size)
-    repeat(3) {
+    repeat(minHeap.size) {
         val curr = minHeap.poll()
         list.add(curr.key)
     }
@@ -39,7 +39,7 @@ private fun idsProduct(ids: IntArray): Long {
     if (n == 1) return ids[0] * 1L
     if (n == 2) return ids[0] * ids[1] * 1L
     val fi = findFrequentId(ids)
-    val result = fi[0] * fi[1] * fi[2] * 1L
+    val result = fi.fold(1L) {acc, x -> acc * x}
     return result
 }
 
