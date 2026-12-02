@@ -8,13 +8,6 @@ val map = hashMapOf<Char, Int>().apply {
 }
 
 fun findDistance(instruction: String): Int {
-    val map = hashMapOf<Char, Int>()
-    map['r'] = 0
-    map['o'] = 1
-    map['y'] = 2
-    map['g'] = 3
-    map['b'] = 4
-    map['v'] = 5
     var prev = 'r'
     var dist = 0
     for ( curr in instruction.toCharArray()) {
