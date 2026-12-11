@@ -9,6 +9,7 @@ private fun rotateSquareCount(grid: Array<CharArray>): Int {
             if (grid[i][j] == '#') {
                 for ( p in 0 until min(m-i, n-j))
                     for (q in 1 until min(i+1, m-j-p)){
+                        // topic - vector algebra
                         if (grid[i + p][j + q] == '#' && grid[i - q][j + p] == '#' && grid[i + p - q][j + q + p] == '#') { count++ }
                     }
             }
